@@ -1,4 +1,4 @@
-# Olá, eu sou o Júlio! 👋
+# Olá, eu sou o Kocho! 👋
 
 ### 👨‍💻 Desenvolvedor Web | Full Stack | Python | React | SQL | Automação & Web Scraping
 
