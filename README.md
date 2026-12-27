@@ -32,20 +32,6 @@ Sou um desenvolvedor com experiência em todo o ciclo de vida de uma aplicação
 
 ---
 
-### 🚀 Projeto em Destaque
-
-**[Market Sentinel Pro](https://github.com/juliocouteau/market-sentinel-pro)**  
-*Um dashboard inteligente de mercado financeiro que utiliza NLP (Processamento de Linguagem Natural) para correlacionar sentimentos de notícias globais com a variação de preços em tempo real.*
-- **Stack:** Python, Streamlit, Pandas, NewsAPI, Plotly.
-- **Diferencial:** Implementação de lógica técnica (MA20) e IA para tomada de decisão.
-
-- **[Twitter Project - Final Edition](https://github.com/juliocouteau/ProjetoFinalTwitter)**  
-*Desenvolvimento de uma plataforma inspirada no Twitter, focada em performance de front-end e integração de sistemas.*
-- **Stack:** HTML5, SASS/CSS3, JavaScript e Automação com Gulp.
-- **Diferencial:** Arquitetura de componentes modularizada, uso de pré-processadores para estilização avançada e workflow de desenvolvimento automatizado.
-
----
-
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
@@ -53,8 +39,3 @@ Sou um desenvolvedor com experiência em todo o ciclo de vida de uma aplicação
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juliocouteau&layout=compact&theme=dark"/>
 </div>
 
----
-
-### 📫 Vamos nos conectar?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julio-santos-python/)
