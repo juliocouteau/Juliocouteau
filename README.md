@@ -1,5 +1,3 @@
-# Olá, eu sou o Kocho! 👋
-
 ### 👨‍💻 Desenvolvedor Web | Full Stack | Python | React | SQL | Automação & Web Scraping
 
 Sou um desenvolvedor com experiência em todo o ciclo de vida de uma aplicação, desde a criação de interfaces modernas até a automação de testes e configuração de servidores. Meu foco é escrever código limpo, eficiente e escalável.
